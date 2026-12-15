@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0-20261215",
+  "date": "2026-12-15",
+  "notes": [
+    "업데이트 알림과 자동 설치를 넣었습니다",
+    "좁은 화면에서 잘리던 단추와 칸을 정리했습니다",
+    "지형을 바꾸면 지형회절 단면을 새로 불러옵니다",
+    "카드 제목 들여쓰기를 맞췄습니다",
+    "설치 화면과 정보 창에 저작권 안내를 넣었습니다"
+  ],
+  "link": "https://github.com/dawon921-ux/eia-platform-update/releases/tag/v1.0.0-20261215",
+  "message": "",
+  "installer": {
+    "url": "https://github.com/dawon921-ux/eia-platform-update/releases/download/v1.0.0-20261215/EIA_Platform_Setup_1.0.0-20261215.exe",
+    "sha256": "9a10fcf6e53217b2213c51fb5f97e92eb69fc8242fe3e2f5dfcf706fa242eb95",
+    "size": 158490127
+  }
+}
