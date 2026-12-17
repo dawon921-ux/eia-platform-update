@@ -1,21 +1,20 @@
 {
-  "version": "1.0.0-20261216",
-  "date": "2026-12-16",
+  "version": "1.0.0-20261217",
+  "date": "2026-12-17",
   "notes": [
-    "사후 탭을 넣었습니다. 출장 차수별 사진 위치·사진·문서·메모를 봅니다",
-    "제본 탭을 넣었습니다. PDF로 내보내고 컬러 쪽을 나눕니다",
-    "평가서 검색에 평가대행자 조건을 넣었습니다",
-    "토양 측정망 조회를 고치고 해양·토양 조회 조건을 대기와 맞췄습니다",
-    "주소와 좌표 검색 칸을 나누고 경관 조망점도 주소·좌표로 넣습니다",
-    "계획 건물을 SHP 파일별로 나눠 색을 바꿀 수 있습니다",
-    "경관 방위·축척, 방위표 크기 조절, 미리보기 단면선 지우기를 넣었습니다",
-    "새 버전 알림 창과 소음진동 주변 건물 자동 불러오기를 넣었습니다"
+    "CAD 도면처럼 선이 아주 많은 사업지구를 올릴 때 멈추던 것을 고쳤습니다",
+    "반경 원 계산과 지도 확대가 빨라졌습니다",
+    "사후 탭 출장 차수 표와 문서·메모 칸 너비를 끌어서 바꿀 수 있습니다",
+    "제본은 보고서 폴더에 _PDF 폴더만 만듭니다",
+    "제본 쪽 미리보기를 Ctrl+휠로 크게 또는 작게 봅니다",
+    "설정에서 제본할 때 한글 '모두 허용'을 묻지 않게 할 수 있습니다",
+    "사후 사진 보기의 같은 자리 사진은 마우스를 올려 × 로 뺄 수 있습니다"
   ],
-  "link": "https://github.com/dawon921-ux/eia-platform-update/releases/tag/v1.0.0-20261216",
+  "link": "https://github.com/dawon921-ux/eia-platform-update/releases/tag/v1.0.0-20261217",
   "message": "",
   "installer": {
-    "url": "https://github.com/dawon921-ux/eia-platform-update/releases/download/v1.0.0-20261216/EIA_Platform_Setup_1.0.0-20261216.exe",
-    "sha256": "f1eade4db6be92a0153b5745c7536b6f0b0b81cc37fbe3a1b508f2e479283198",
-    "size": 159543795
+    "url": "https://github.com/dawon921-ux/eia-platform-update/releases/download/v1.0.0-20261217/EIA_Platform_Setup_1.0.0-20261217.exe",
+    "sha256": "79130ed27955c53223b437d09eb0ad25fcb3a62e317e498226cb013cbc6f17ce",
+    "size": 159566271
   }
 }
