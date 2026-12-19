@@ -1,7 +1,9 @@
 {
-  "version": "1.0.0-20261219",
+  "version": "1.0.0-20261219b",
   "date": "2026-12-19",
   "notes": [
+    "레이어 메뉴에서 이름이 긴 참고 레이어가 있으면 심볼 설정 단추가 메뉴 밖으로 밀리던 것을 고쳤습니다",
+    "이름이 길면 레이어 메뉴를 조금 넓혀 이름을 덜 줄입니다",
     "사후 지도에 저감시설 14종을 놓고 제원·설치일자·메모를 적을 수 있습니다",
     "사후 지도에 글을 쓰고 크기·회전·위치를 손잡이로 바꿀 수 있습니다",
     "사후 지도에서도 단면·도곽·로드뷰·방위표·축척을 쓸 수 있습니다",
@@ -9,11 +11,11 @@
     "생태자연도 편입 테두리를 얇게 바꾸고 굵기에 아주 얇게를 더했습니다",
     "사이드바 글자를 왼쪽으로 맞추고 묶음 표시를 가는 꺾쇠로 바꿨습니다"
   ],
-  "link": "https://github.com/dawon921-ux/eia-platform-update/releases/tag/v1.0.0-20261219",
+  "link": "https://github.com/dawon921-ux/eia-platform-update/releases/tag/v1.0.0-20261219b",
   "message": "",
   "installer": {
-    "url": "https://github.com/dawon921-ux/eia-platform-update/releases/download/v1.0.0-20261219/EIA_Platform_Setup_1.0.0-20261219.exe",
-    "sha256": "5068f6340fd4e3513b574d1ee4b25bb0d215d860574562d0e03a9ed8166a66ba",
-    "size": 159748182
+    "url": "https://github.com/dawon921-ux/eia-platform-update/releases/download/v1.0.0-20261219b/EIA_Platform_Setup_1.0.0-20261219b.exe",
+    "sha256": "dcaf21dce8fb27dc51bd02d321935b592bbbab4d17ca95f23f44c8934426cc8f",
+    "size": 159734114
   }
 }
