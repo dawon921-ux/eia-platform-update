@@ -1,20 +1,19 @@
 {
-  "version": "1.0.0-20261221",
+  "version": "1.0.0-20261221b",
   "date": "2026-12-21",
   "notes": [
-    "경관 탭에 현장 사진을 더했습니다. 사진을 끌어 놓으면 위치·방향·화각을 사진 정보에서 읽습니다",
-    "사진 합성 창에서 현장 사진 위에 계획 건물을 겹쳐 보고 그림으로 저장할 수 있습니다",
-    "윤곽선으로 방향·화각을 맞추고, 가림 붓으로 나무·전봇대를 계획 건물 앞에 둘 수 있습니다",
-    "촬영 시각의 해 방향으로 계획 건물 그림자를 그립니다",
-    "경관 3D에 사진 자리마다 액자가 서고, 액자를 클릭하면 그 사진 시점으로 옮겨 갑니다",
-    "경관 3D에서 사진을 지형·건물에 덮어 볼 수 있습니다",
-    "CIA MCP와 AI 비서도 현장 사진 목록과 맞춘 값을 읽습니다"
+    "경관 3D를 열면 현장 사진이 지형과 건물에 바로 덮여 보입니다. 처음 화면은 사진 1 뒤쪽입니다",
+    "사진 시점에서는 사진을 그대로 보며 계획 건물이 실제 산 뒤로 가려지게 그립니다",
+    "맞추기에서 끌어서 방향과 기울기를, 휠로 화각을 맞춥니다. 자동 맞춤은 사진 하늘선과 능선을 맞대어 고칩니다",
+    "가시권 사업 후 보기에서 조망점에서 보이는 계획 건물을 따로 색칠합니다",
+    "3D 나란히 보기에서 왼쪽은 사업 전, 오른쪽은 사업 후 가시권을 보입니다",
+    "조망점과 계획 건물을 잇는 직선은 기본으로 숨기고, 레이어 메뉴의 시선에서 켭니다"
   ],
-  "link": "https://github.com/dawon921-ux/eia-platform-update/releases/tag/v1.0.0-20261221",
+  "link": "https://github.com/dawon921-ux/eia-platform-update/releases/tag/v1.0.0-20261221b",
   "message": "",
   "installer": {
-    "url": "https://github.com/dawon921-ux/eia-platform-update/releases/download/v1.0.0-20261221/EIA_Platform_Setup_1.0.0-20261221.exe",
-    "sha256": "a5221e9c99ead33b1714fec03f2c721068f5663bf2b4c7ce71bd57aeb3e7baf0",
-    "size": 159979305
+    "url": "https://github.com/dawon921-ux/eia-platform-update/releases/download/v1.0.0-20261221b/EIA_Platform_Setup_1.0.0-20261221b.exe",
+    "sha256": "4f23188f22f1025be1fc59fc08ce271293dd8289aa80942f9cf43c899722d176",
+    "size": 160130066
   }
 }
